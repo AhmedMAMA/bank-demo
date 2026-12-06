@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Bank Beta - Entreprise unique" id="0">
+    <mxGraphModel dx="1049" dy="1032" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1300" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="users" parent="1" style="swimlane;html=0;startSize=36;horizontal=1;rounded=1;fillColor=#dae8fc;swimlaneFillColor=#ffffff;strokeColor=#6c8ebf;fontStyle=1;fontSize=16;" value="users" vertex="1">
+          <mxGeometry height="260" width="450" x="40" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="users_0" parent="users" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="PK  id : bigint" vertex="1">
+          <mxGeometry height="28" width="450" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="users_1" parent="users" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="name : varchar" vertex="1">
+          <mxGeometry height="28" width="450" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="users_2" parent="users" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="email : varchar [UNIQUE]" vertex="1">
+          <mxGeometry height="28" width="450" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="users_3" parent="users" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="password : varchar [haché]" vertex="1">
+          <mxGeometry height="28" width="450" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="users_4" parent="users" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="role : operator / manager / director" vertex="1">
+          <mxGeometry height="28" width="450" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="users_5" parent="users" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="is_active : boolean = true" vertex="1">
+          <mxGeometry height="28" width="450" y="176" as="geometry" />
+        </mxCell>
+        <mxCell id="users_6" parent="users" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="created_at : timestamp" vertex="1">
+          <mxGeometry height="28" width="450" y="204" as="geometry" />
+        </mxCell>
+        <mxCell id="users_7" parent="users" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="updated_at : timestamp" vertex="1">
+          <mxGeometry height="28" width="450" y="232" as="geometry" />
+        </mxCell>
+        <mxCell id="products" parent="1" style="swimlane;html=0;startSize=36;horizontal=1;rounded=1;fillColor=#dae8fc;swimlaneFillColor=#ffffff;strokeColor=#6c8ebf;fontStyle=1;fontSize=16;" value="products" vertex="1">
+          <mxGeometry height="260" width="450" x="40" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="products_0" parent="products" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="PK  id : bigint" vertex="1">
+          <mxGeometry height="28" width="450" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="products_1" parent="products" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="nom : varchar" vertex="1">
+          <mxGeometry height="28" width="450" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="products_2" parent="products" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="price_unit : bigint ≥ 0" vertex="1">
+          <mxGeometry height="28" width="450" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="products_3" parent="products" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="sale_unit : varchar(20)" vertex="1">
+          <mxGeometry height="28" width="450" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="products_4" parent="products" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="stock_available : decimal(12,3) ≥ 0" vertex="1">
+          <mxGeometry height="28" width="450" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="products_5" parent="products" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="is_active : boolean = true" vertex="1">
+          <mxGeometry height="28" width="450" y="176" as="geometry" />
+        </mxCell>
+        <mxCell id="products_6" parent="products" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="created_at : timestamp" vertex="1">
+          <mxGeometry height="28" width="450" y="204" as="geometry" />
+        </mxCell>
+        <mxCell id="products_7" parent="products" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="updated_at : timestamp" vertex="1">
+          <mxGeometry height="28" width="450" y="232" as="geometry" />
+        </mxCell>
+        <mxCell id="orders" parent="1" style="swimlane;html=0;startSize=36;horizontal=1;rounded=1;fillColor=#dae8fc;swimlaneFillColor=#ffffff;strokeColor=#6c8ebf;fontStyle=1;fontSize=16;" value="orders" vertex="1">
+          <mxGeometry height="288" width="450" x="710" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_0" parent="orders" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="PK  id : bigint" vertex="1">
+          <mxGeometry height="28" width="450" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_1" parent="orders" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="reference : varchar [UNIQUE]" vertex="1">
+          <mxGeometry height="28" width="450" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_2" parent="orders" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="FK  cashier_id → users.id" vertex="1">
+          <mxGeometry height="28" width="450" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_3" parent="orders" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="total_amount : bigint ≥ 0" vertex="1">
+          <mxGeometry height="28" width="450" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_4" parent="orders" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="currency : char(3) = XOF" vertex="1">
+          <mxGeometry height="28" width="450" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_5" parent="orders" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="status : draft / pending_payment / paid / cancelled" vertex="1">
+          <mxGeometry height="28" width="450" y="176" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_6" parent="orders" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="paid_at : timestamp [NULL]" vertex="1">
+          <mxGeometry height="28" width="450" y="204" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_7" parent="orders" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="created_at : timestamp" vertex="1">
+          <mxGeometry height="28" width="450" y="232" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_8" parent="orders" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="updated_at : timestamp" vertex="1">
+          <mxGeometry height="28" width="450" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="order_items" parent="1" style="swimlane;html=0;startSize=36;horizontal=1;rounded=1;fillColor=#dae8fc;swimlaneFillColor=#ffffff;strokeColor=#6c8ebf;fontStyle=1;fontSize=16;" value="order_items" vertex="1">
+          <mxGeometry height="316" width="450" x="700" y="562" as="geometry" />
+        </mxCell>
+        <mxCell id="order_items_0" parent="order_items" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="PK  id : bigint" vertex="1">
+          <mxGeometry height="28" width="450" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="order_items_1" parent="order_items" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="FK  order_id → orders.id" vertex="1">
+          <mxGeometry height="28" width="450" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="order_items_2" parent="order_items" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="FK  product_id → products.id" vertex="1">
+          <mxGeometry height="28" width="450" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="order_items_3" parent="order_items" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="product_name : varchar [copie historique]" vertex="1">
+          <mxGeometry height="28" width="450" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="order_items_4" parent="order_items" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="sale_unit : varchar(20) [copie historique]" vertex="1">
+          <mxGeometry height="28" width="450" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="order_items_5" parent="order_items" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="quantity : decimal(12,3) &gt; 0" vertex="1">
+          <mxGeometry height="28" width="450" y="176" as="geometry" />
+        </mxCell>
+        <mxCell id="order_items_6" parent="order_items" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="unit_price_amount : bigint ≥ 0" vertex="1">
+          <mxGeometry height="28" width="450" y="204" as="geometry" />
+        </mxCell>
+        <mxCell id="order_items_7" parent="order_items" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="line_total_amount : bigint ≥ 0" vertex="1">
+          <mxGeometry height="28" width="450" y="232" as="geometry" />
+        </mxCell>
+        <mxCell id="order_items_8" parent="order_items" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="created_at : timestamp" vertex="1">
+          <mxGeometry height="28" width="450" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="order_items_9" parent="order_items" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="updated_at : timestamp" vertex="1">
+          <mxGeometry height="28" width="450" y="288" as="geometry" />
+        </mxCell>
+        <mxCell id="payments" parent="1" style="swimlane;html=0;startSize=36;horizontal=1;rounded=1;fillColor=#dae8fc;swimlaneFillColor=#ffffff;strokeColor=#6c8ebf;fontStyle=1;fontSize=16;" value="payments" vertex="1">
+          <mxGeometry height="456" width="450" x="1380" as="geometry" />
+        </mxCell>
+        <mxCell id="payments_0" parent="payments" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="PK  id : bigint" vertex="1">
+          <mxGeometry height="28" width="450" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="payments_1" parent="payments" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="FK  order_id → orders.id" vertex="1">
+          <mxGeometry height="28" width="450" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="payments_2" parent="payments" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="reference : varchar [UNIQUE]" vertex="1">
+          <mxGeometry height="28" width="450" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="payments_3" parent="payments" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="method : cash / card / mobile_money" vertex="1">
+          <mxGeometry height="28" width="450" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="payments_4" parent="payments" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="channel : cash_register / tpe / web_qr" vertex="1">
+          <mxGeometry height="28" width="450" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="payments_5" parent="payments" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="provider : varchar [NULL]" vertex="1">
+          <mxGeometry height="28" width="450" y="176" as="geometry" />
+        </mxCell>
+        <mxCell id="payments_6" parent="payments" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="provider_reference : varchar [NULL]" vertex="1">
+          <mxGeometry height="28" width="450" y="204" as="geometry" />
+        </mxCell>
+        <mxCell id="payments_7" parent="payments" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="amount : bigint ≥ 0" vertex="1">
+          <mxGeometry height="28" width="450" y="232" as="geometry" />
+        </mxCell>
+        <mxCell id="payments_8" parent="payments" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="currency : char(3) = XOF" vertex="1">
+          <mxGeometry height="28" width="450" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="payments_9" parent="payments" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="status : pending / succeeded / failed / cancelled / expired" vertex="1">
+          <mxGeometry height="28" width="450" y="288" as="geometry" />
+        </mxCell>
+        <mxCell id="payments_10" parent="payments" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="cash_received_amount : bigint [NULL]" vertex="1">
+          <mxGeometry height="28" width="450" y="316" as="geometry" />
+        </mxCell>
+        <mxCell id="payments_11" parent="payments" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="change_amount : bigint [NULL]" vertex="1">
+          <mxGeometry height="28" width="450" y="344" as="geometry" />
+        </mxCell>
+        <mxCell id="payments_12" parent="payments" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="paid_at : timestamp [NULL]" vertex="1">
+          <mxGeometry height="28" width="450" y="372" as="geometry" />
+        </mxCell>
+        <mxCell id="payments_13" parent="payments" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="created_at : timestamp" vertex="1">
+          <mxGeometry height="28" width="450" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="payments_14" parent="payments" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;whiteSpace=wrap;" value="updated_at : timestamp" vertex="1">
+          <mxGeometry height="28" width="450" y="428" as="geometry" />
+        </mxCell>
+        <mxCell id="edge0" edge="1" parent="1" source="users" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=ERmany;startArrow=ERone;fontSize=12;labelBackgroundColor=#ffffff;strokeWidth=2;" target="orders" value="1 → 0..N commandes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" edge="1" parent="1" source="orders" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=ERmany;startArrow=ERone;fontSize=12;labelBackgroundColor=#ffffff;strokeWidth=2;" target="order_items" value="1 → 0..N lignes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2" edge="1" parent="1" source="products" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=ERmany;startArrow=ERone;fontSize=12;labelBackgroundColor=#ffffff;strokeWidth=2;" target="order_items" value="1 → 0..N lignes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge3" edge="1" parent="1" source="orders" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=ERmany;startArrow=ERone;fontSize=12;labelBackgroundColor=#ffffff;strokeWidth=2;" target="payments" value="1 → 0..N tentatives">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="notes" parent="1" style="rounded=1;whiteSpace=wrap;html=0;align=left;verticalAlign=top;spacing=16;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;" value="RÈGLES — VERSION TEST, UNE ENTREPRISE&#xa;• Panier = commande draft ; une commande à payer contient au moins une ligne.&#xa;• Total commande = somme des lignes (sans remise ni taxes séparées pour cette version).&#xa;• Montants entiers : XOF 3500 = 3 500 FCFA ; arrondi explicite pour les quantités fractionnaires.&#xa;• Prix / noms / unités copiés dans les lignes pour conserver les ventes historiques.&#xa;• UNIQUE(provider, provider_reference) lorsque renseigné ; confirmation idempotente côté serveur.&#xa;• Un seul encaissement réussi couvrant le total pour cette version ; plusieurs tentatives possibles.&#xa;• Ne pas supprimer l’historique en cascade ; désactiver les produits / utilisateurs.&#xa;• Stock diminué une seule fois à la confirmation de vente, avec contrôle atomique du disponible." vertex="1">
+          <mxGeometry height="230" width="1510" x="40" y="1000" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
